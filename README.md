@@ -51,6 +51,8 @@ Traffic flow:
                        │
                     Amazon S3
 
+
+```
 🛠️ AWS Services Used
 
 | Service              | Purpose                                   |
@@ -149,15 +151,3 @@ Sachin Vaishnav
 B.Tech | Software Development | Cloud & AI
 
 GitHub: SachinVaishnav2980
-
-
-
-### One important thing for your image
-
-
-Since your file is named:
-
-
-```text
-AWS Terraform Infra.jpg
-
