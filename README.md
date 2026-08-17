@@ -1,7 +1,6 @@
 # AWS Infrastructure Automation using Terraform
 
 ![AWS Terraform Architecture](./AWS%20Terraform%20Infra.jpg)
-- <img width="996" height="716" alt="AWS Terraform Infra" src="https://github.com/user-attachments/assets/80110fd9-a459-44cf-a5c4-b0bc89d7b1d2" />
 
 ## 📌 Overview
 
